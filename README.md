@@ -10,3 +10,8 @@ Lighthouse Mobile’i tulemused avalehel:
 - Best Practices: 74
 
 <img width="277" height="103" alt="image" src="https://github.com/user-attachments/assets/d20dc9dd-aa0c-4f37-975e-fe8a07220071" />
+
+## Kuidas jõuab minu õpimapp kursuseserverisse?
+
+<img width="1108" height="979" alt="deploy-teekond" src="https://github.com/user-attachments/assets/33d64c16-c726-4498-9097-8389b8891067" />
+
